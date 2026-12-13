@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pair Curing Chamber",
+        "description": "In Curing Chamber, open Account → Chamber settings → Connect Home Assistant and copy the one-time pairing code.",
+        "data": {"code": "Pairing code"}
+      }
+    },
+    "error": {
+      "invalid_code": "This pairing code is invalid, expired, or already used.",
+      "cannot_connect": "Could not reach Curing Chamber. Try again."
+    },
+    "abort": {"already_configured": "Curing Chamber is already paired."}
+  }
+}
