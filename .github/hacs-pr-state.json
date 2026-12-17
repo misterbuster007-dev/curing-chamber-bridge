@@ -1,0 +1,16 @@
+{
+  "state": "open",
+  "merged": false,
+  "merged_at": null,
+  "closed_at": null,
+  "head_sha": "4684a126d8a89f0cb0d53feffa6da3bfcaa4e820",
+  "labels": [
+    "New default repository"
+  ],
+  "comment_ids": [],
+  "review_ids": [],
+  "failing_checks": [
+    "Action checks completed",
+    "Require Pull Request labels"
+  ]
+}
