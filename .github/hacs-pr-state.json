@@ -1,15 +1,20 @@
 {
-  "state": "open",
-  "merged": false,
-  "merged_at": null,
-  "closed_at": null,
+  "state": "closed",
+  "merged": true,
+  "merged_at": "2026-12-18T09:57:17Z",
+  "closed_at": "2026-12-18T09:57:17Z",
   "head_sha": "4684a126d8a89f0cb0d53feffa6da3bfcaa4e820",
   "labels": [
     "New default repository"
   ],
-  "comment_ids": [],
+  "comment_ids": [
+    7832220806,
+    7836956884,
+    7840927446
+  ],
   "review_ids": [
-    6403928975
+    6403928975,
+    6408338390
   ],
   "failing_checks": [
     "Action checks completed",
