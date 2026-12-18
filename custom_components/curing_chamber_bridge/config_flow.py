@@ -50,7 +50,7 @@ class CuringChamberConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                                 self._get_reauth_entry(), data_updates={"writer": writer}
                             )
                         return self.async_create_entry(
-                            title="Curing Chamber", data={"writer": writer}
+                            title="Charcuterie Hub Bridge", data={"writer": writer}
                         )
                     errors["code"] = "invalid_code"
         return self.async_show_form(

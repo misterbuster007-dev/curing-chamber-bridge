@@ -1,6 +1,6 @@
-# Curing Chamber Telemetry Bridge
+# Charcuterie Hub Bridge
 
-Publish temperature and humidity from Home Assistant to Curing Chamber without running a separate bridge process.
+Publish temperature and humidity from Home Assistant to Charcuterie Hub without running a separate bridge process.
 
 <!-- marketplace-hide-start -->
 [Open in Home Assistant Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=misterbuster007-dev&repository=curing-chamber-bridge&category=integration)
